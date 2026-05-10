@@ -1,0 +1,5 @@
+1,Dr. Usman Ali,Cardiology,03001111111,doc123,1500.00
+2,Dr. Ayesha Malik,Neurology,03002222222,doc456,2000.00
+4,ali,eye,01234567890,0123456,1200.00
+5,umer,kidney,01234567891,password,1000.00
+6,maida,cardiology,01234567897,123456,1505.00

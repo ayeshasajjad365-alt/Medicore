@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Medicore/Medicore.vcxproj" Id="64da04ec-1c6d-4991-ae9a-8e3291a70913" />
+</Solution>
